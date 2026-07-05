@@ -1,8 +1,6 @@
 class ApiConstants {
- // static const String baseUrl = 'https://sayedsabbir2000.sobhoy.com/api/v1';
-  static const String baseUrl = 'https://api.rmeducators.com/api/v1';
- // static const String imageBaseUrl = 'http://sayedsabbir2000.sobhoy.com';
-  static const String imageBaseUrl = 'https://api.rmeducators.com';
+  static const String baseUrl = String.fromEnvironment('BASE_URL');
+  static const String imageBaseUrl = String.fromEnvironment('IMAGE_BASE_URL');
 
   // Auth
   static const String register = '/user/register';
